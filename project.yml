@@ -1,0 +1,19 @@
+name: WiFiLimit
+
+options:
+  deploymentTarget:
+    iOS: "17.0"
+
+targets:
+  WiFiLimit:
+    type: application
+    platform: iOS
+    sources:
+      - path: WiFiLimit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.WiFiLimit
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: WiFiLimit
+        TARGETED_DEVICE_FAMILY: "1,2"
