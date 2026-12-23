@@ -1,0 +1,104 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+
+/* Begin PBXBuildFile section */
+ A10000000000000000000001 /* WiFiLimitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* WiFiLimitApp.swift */; };
+ A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* ContentView.swift */; };
+ A10000000000000000000003 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* AppSettings.swift */; };
+ A10000000000000000000004 /* DailyUsage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* DailyUsage.swift */; };
+ A10000000000000000000005 /* TrafficCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* TrafficCalculator.swift */; };
+ A10000000000000000000006 /* WiFiInterfaceMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* WiFiInterfaceMonitor.swift */; };
+ A10000000000000000000007 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* NotificationManager.swift */; };
+ A10000000000000000000008 /* UsageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008 /* UsageStore.swift */; };
+ A10000000000000000000009 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* DashboardView.swift */; };
+ A1000000000000000000000A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000A /* SettingsView.swift */; };
+ A1000000000000000000000B /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000B /* HistoryView.swift */; };
+ A1000000000000000000000C /* WiFiLimitWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000C /* WiFiLimitWidget.swift */; };
+ A1000000000000000000000D /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000E /* WidgetKit.framework */; };
+ A1000000000000000000000F /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000000000000000000010 /* SwiftUI.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+ B10000000000000000000001 /* WiFiLimitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiLimitApp.swift; sourceTree = "<group>"; };
+ B10000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+ B10000000000000000000003 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+ B10000000000000000000004 /* DailyUsage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyUsage.swift; sourceTree = "<group>"; };
+ B10000000000000000000005 /* TrafficCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrafficCalculator.swift; sourceTree = "<group>"; };
+ B10000000000000000000006 /* WiFiInterfaceMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiInterfaceMonitor.swift; sourceTree = "<group>"; };
+ B10000000000000000000007 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+ B10000000000000000000008 /* UsageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageStore.swift; sourceTree = "<group>"; };
+ B10000000000000000000009 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+ B1000000000000000000000A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+ B1000000000000000000000B /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+ B1000000000000000000000C /* WiFiLimitWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiLimitWidget.swift; sourceTree = "<group>"; };
+ B1000000000000000000000D /* WiFiLimit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WiFiLimit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+ B1000000000000000000000E /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+ B10000000000000000000010 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+ B10000000000000000000011 /* WiFiLimitWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WiFiLimitWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+ B10000000000000000000012 /* WiFiLimit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WiFiLimit.entitlements; sourceTree = "<group>"; };
+ B10000000000000000000013 /* WiFiLimitWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WiFiLimitWidget.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+ C10000000000000000000001 /* App Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+ C10000000000000000000002 /* Widget Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A1000000000000000000000D, A1000000000000000000000F,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+ D10000000000000000000001 = {isa = PBXGroup; children = (D10000000000000000000002, D10000000000000000000003, D10000000000000000000004, D10000000000000000000005,); sourceTree = "<group>"; };
+ D10000000000000000000002 /* WiFiLimit */ = {isa = PBXGroup; children = (D10000000000000000000006, D10000000000000000000007, D10000000000000000000008, D10000000000000000000009, B10000000000000000000012,); path = WiFiLimit; sourceTree = "<group>"; };
+ D10000000000000000000003 /* WiFiLimitWidget */ = {isa = PBXGroup; children = (B1000000000000000000000C, B10000000000000000000013,); path = WiFiLimitWidget; sourceTree = "<group>"; };
+ D10000000000000000000004 /* Products */ = {isa = PBXGroup; children = (B1000000000000000000000D, B10000000000000000000011,); name = Products; sourceTree = "<group>"; };
+ D10000000000000000000005 /* Frameworks */ = {isa = PBXGroup; children = (B1000000000000000000000E, B10000000000000000000010,); name = Frameworks; sourceTree = "<group>"; };
+ D10000000000000000000006 /* App */ = {isa = PBXGroup; children = (B10000000000000000000001, B10000000000000000000002,); path = App; sourceTree = "<group>"; };
+ D10000000000000000000007 /* Models */ = {isa = PBXGroup; children = (B10000000000000000000003, B10000000000000000000004,); path = Models; sourceTree = "<group>"; };
+ D10000000000000000000008 /* Services */ = {isa = PBXGroup; children = (B10000000000000000000005, B10000000000000000000006, B10000000000000000000007, B10000000000000000000008,); path = Services; sourceTree = "<group>"; };
+ D10000000000000000000009 /* Views */ = {isa = PBXGroup; children = (D1000000000000000000000A, D1000000000000000000000B, D1000000000000000000000C,); path = Views; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+ E10000000000000000000001 /* WiFiLimit */ = {isa = PBXNativeTarget; buildConfigurationList = F10000000000000000000001; buildPhases = (C10000000000000000000003, C10000000000000000000001,); buildRules = (); dependencies = (); name = WiFiLimit; productName = WiFiLimit; productReference = B1000000000000000000000D; productType = "com.apple.product-type.application"; };
+ E10000000000000000000002 /* WiFiLimitWidget */ = {isa = PBXNativeTarget; buildConfigurationList = F10000000000000000000002; buildPhases = (C10000000000000000000005, C10000000000000000000002,); buildRules = (); dependencies = (); name = WiFiLimitWidget; productName = WiFiLimitWidget; productReference = B10000000000000000000011; productType = "com.apple.product-type.app-extension"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+ H10000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {E10000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; E10000000000000000000002 = {CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = F10000000000000000000003; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, uk,); mainGroup = D10000000000000000000001; productRefGroup = D10000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (E10000000000000000000001, E10000000000000000000002,); };
+/* End PBXProject section */
+
+/* Begin PBXBuildFile section */
+ A10000000000000000000014 /* Embed App Extensions */ = {isa = PBXBuildFile; fileRef = B10000000000000000000011; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy,); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+ C10000000000000000000003 /* App Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001, A10000000000000000000002, A10000000000000000000003, A10000000000000000000004, A10000000000000000000005, A10000000000000000000006, A10000000000000000000007, A10000000000000000000008, A10000000000000000000009, A1000000000000000000000A, A1000000000000000000000B,); runOnlyForDeploymentPostprocessing = 0; };
+ C10000000000000000000004 /* Embed App Extensions */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (A10000000000000000000014,); name = "Embed App Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+ C10000000000000000000005 /* Widget Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A1000000000000000000000C,); runOnlyForDeploymentPostprocessing = 0; };
+ C10000000000000000000006 /* Widget Extension Embed */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (); name = "Embed App Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+ G10000000000000000000001 = {isa = PBXTargetDependency; target = E10000000000000000000002; targetProxy = I10000000000000000000001; };
+/* End PBXTargetDependency section */
+
+/* Begin PBXContainerItemProxy section */
+ I10000000000000000000001 = {isa = PBXContainerItemProxy; containerPortal = H10000000000000000000001; proxyType = 1; remoteGlobalIDString = E10000000000000000000002; remoteInfo = WiFiLimitWidget; };
+/* End PBXContainerItemProxy section */
+
+/* Begin XCBuildConfiguration section */
+ J10000000000000000000001 /* Project Debug */ = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; SDKROOT = iphoneos; }; name = Debug; };
+ J10000000000000000000002 /* Project Release */ = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; SDKROOT = iphoneos; }; name = Release; };
+ J10000000000000000000003 /* App Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "WiFi Limit"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; PRODUCT_BUNDLE_IDENTIFIER = com.example.WiFiLimit; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; }; name = Debug; };
+ J10000000000000000000004 /* App Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "WiFi Limit"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities"; PRODUCT_BUNDLE_IDENTIFIER = com.example.WiFiLimit; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; }; name = Release; };
+ J10000000000000000000005 /* Widget Debug */ = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; CODE_SIGN_ENTITLEMENTS = WiFiLimitWidget/WiFiLimitWidget.entitlements; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "WiFi Limit Widget"; INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension"; PRODUCT_BUNDLE_IDENTIFIER = com.example.WiFiLimit.Widget; PRODUCT_NAME = "$(TARGET_NAME)"; SKIP_INSTALL = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+ J10000000000000000000006 /* Widget Release */ = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; CODE_SIGN_ENTITLEMENTS = WiFiLimitWidget/WiFiLimitWidget.entitlements; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension"; PRODUCT_BUNDLE_IDENTIFIER = com.example.WiFiLimit.Widget; PRODUCT_NAME = "$(TARGET_NAME)"; SKIP_INSTALL = YES; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 17.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+ J10000000000000000000007 /* Project config list */ = {isa = XCConfigurationList; buildConfigurations = (J10000000000000000000001, J10000000000000000000002,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ J10000000000000000000008 /* App config list */ = {isa = XCConfigurationList; buildConfigurations = (J10000000000000000000003, J10000000000000000000004,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ J10000000000000000000009 /* Widget config list */ = {isa = XCConfigurationList; buildConfigurations = (J10000000000000000000005, J10000000000000000000006,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCBuildConfiguration section */
+ };
+ rootObject = H10000000000000000000001;
+}
